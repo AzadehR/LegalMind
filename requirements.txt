@@ -1,0 +1,33 @@
+# LegalMind – Agentic RAG Contract Analysis System
+# Install: pip install -r requirements.txt
+
+# Core LLM & LangChain
+langchain>=0.2.0
+langchain-google-genai>=1.0.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+google-generativeai>=0.7.0
+
+# Vector Store
+chromadb>=0.5.0
+
+# Document loading
+pypdf>=4.0.0
+unstructured>=0.14.0
+
+# Word document generation
+python-docx>=1.1.0
+
+# Database
+# sqlite3 is built-in to Python
+
+# Web UI
+streamlit>=1.35.0
+pandas>=2.0.0
+
+# Scheduler
+apscheduler>=3.10.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
